@@ -1,0 +1,19 @@
+name: gramcrew
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: communication
+  tags:
+    - telegram
+    - messaging
+    - communication
+    - productivity
+    - remote
+about:
+  title: GramCrew
+  description: Connect chosen Telegram chats to your AI via OAuth 2.1 with explicit chat allowlists, unread-safe reads, secret filtering, and reviewable reply drafts.
+  icon: https://gramcrew.com/apple-touch-icon.png
+remote:
+  transport_type: streamable-http
+  url: https://mcp.gramcrew.com/mcp
